@@ -1,0 +1,31 @@
+order_id,order_date,customer_id,region,product,category,quantity,unit_price,revenue
+1001,2025-01-04,C001,North,Laptop Pro,Electronics,1,1299.00,1299.00
+1002,2025-01-06,C002,West,Noise Cancelling Headphones,Electronics,2,199.00,398.00
+1003,2025-01-10,C003,South,Office Chair,Furniture,1,249.00,249.00
+1004,2025-01-14,C004,East,Standing Desk,Furniture,1,599.00,599.00
+1005,2025-02-02,C005,North,Wireless Mouse,Electronics,4,39.00,156.00
+1006,2025-02-07,C006,West,Laptop Pro,Electronics,1,1299.00,1299.00
+1007,2025-02-12,C007,South,Notebook Set,Office Supplies,10,12.00,120.00
+1008,2025-02-16,C008,East,Monitor 27,Electronics,2,329.00,658.00
+1009,2025-03-03,C009,North,Standing Desk,Furniture,1,599.00,599.00
+1010,2025-03-08,C010,West,USB-C Dock,Electronics,3,149.00,447.00
+1011,2025-03-15,C011,South,Laptop Pro,Electronics,1,1299.00,1299.00
+1012,2025-03-21,C012,East,Desk Lamp,Office Supplies,5,29.00,145.00
+1013,2025-04-01,C013,North,Monitor 27,Electronics,1,329.00,329.00
+1014,2025-04-05,C014,West,Office Chair,Furniture,2,249.00,498.00
+1015,2025-04-11,C015,South,Wireless Mouse,Electronics,6,39.00,234.00
+1016,2025-04-19,C016,East,Laptop Pro,Electronics,1,1299.00,1299.00
+1017,2025-05-04,C017,North,USB-C Dock,Electronics,2,149.00,298.00
+1018,2025-05-09,C018,West,Standing Desk,Furniture,1,599.00,599.00
+1019,2025-05-18,C019,South,Monitor 27,Electronics,2,329.00,658.00
+1020,2025-05-22,C020,East,Noise Cancelling Headphones,Electronics,3,199.00,597.00
+1021,2025-06-02,C021,North,Laptop Pro,Electronics,2,1299.00,2598.00
+1022,2025-06-09,C022,West,Desk Lamp,Office Supplies,4,29.00,116.00
+1023,2025-06-12,C023,South,Standing Desk,Furniture,1,599.00,599.00
+1024,2025-06-24,C024,East,USB-C Dock,Electronics,2,149.00,298.00
+1025,2025-07-03,C025,North,Office Chair,Furniture,1,249.00,249.00
+1026,2025-07-08,C026,West,Monitor 27,Electronics,3,329.00,987.00
+1027,2025-07-15,C027,South,Laptop Pro,Electronics,1,1299.00,1299.00
+1028,2025-07-20,C028,East,Notebook Set,Office Supplies,8,12.00,96.00
+1029,2025-08-02,C029,North,Noise Cancelling Headphones,Electronics,2,199.00,398.00
+1030,2025-08-13,C030,West,Laptop Pro,Electronics,1,1299.00,1299.00
